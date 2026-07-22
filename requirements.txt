@@ -2,6 +2,8 @@ opencv-python
 face_recognition
 numpy
 pandas
+pillow
 streamlit
 onnxruntime
-pillow
+
+
